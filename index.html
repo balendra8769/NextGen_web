@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="NextGen Web is a premium web development agency creating modern, responsive, high-converting websites for ambitious brands."
+    />
+    <title>NextGen Web</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- <div class="loader" aria-hidden="true">
+      <div class="loader-ring"></div>
+    </div>
+
+    <div class="cursor" aria-hidden="true"></div>
+    <div class="cursor-follower" aria-hidden="true"></div> -->
+
+    <header class="site-header">
+      <nav class="nav container">
+        <a class="logo-placeholder" href="#home" aria-label="NextGen Web Home">
+          <span class="logo-mark"><img src="logo.png" alt=""></span>
+          <span class="logo-text-wrap">
+            <span class="logo-title">NextGen Web</span>
+            <span class="logo-tagline">Premium Web Development</span>
+          </span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#services">Services</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#process">Process</a>
+          <!-- <a href="#pricing">Pricing</a> -->
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a class="btn btn-small" href="#contact">Get Free Quote</a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero section">
+        <div class="hero-background" aria-hidden="true">
+          <div class="orb orb-one"></div>
+          <div class="orb orb-two"></div>
+          <div class="orb orb-three"></div>
+          <div class="grid-overlay"></div>
+        </div>
+
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <p class="eyebrow">Premium Web Agency</p>
+            <h1>Build a Website That Grows Your Business</h1>
+            <p class="hero-subtitle">
+              We design and develop modern, responsive, high-performance websites that help businesses build trust, attract customers and increase sales.
+            </p>
+            <div class="hero-actions">
+              <a class="btn" href="#contact">Get Free Quote</a>
+              <a class="btn btn-ghost" href="#portfolio">View Portfolio</a>
+            </div>
+            <ul class="hero-points">
+              <li><span>⚡</span> High-conversion design</li>
+              <li><span>🚀</span> Fast-loading performance</li>
+              <li><span>🛡️</span> Trusted by ambitious brands</li>
+            </ul> <br>
+            <p class="hero-actions"><b>NextGen is a web design and digital marketing agency based in Ahmedabad, India. We build fast, modern, SEO-friendly websites, e-commerce stores, landing pages, and business websites for startups and growing companies.</b></p>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="mockup-card">
+              <div class="mockup-toolbar">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <div class="mockup-content">
+                <div class="mockup-screen">
+                  <div class="screen-header">
+                    <span class="screen-chip active">Brand Launch</span>
+                    <span class="screen-chip">SEO Ready</span>
+                    <span class="screen-chip">Mobile First</span>
+                  </div>
+                  <div class="screen-main">
+                    <div class="screen-card">
+                      <strong>+42% leads</strong>
+                      <span>after a premium redesign</span>
+                    </div>
+                    <div class="screen-card">
+                      <strong>Lightning-fast</strong>
+                      <span>optimized for speed and growth</span>
+                    </div>
+                    <div class="screen-card">
+                      <strong>Elegant UI</strong>
+                      <span>crafted for trust and conversion</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- <div class="scroll-indicator" aria-label="Scroll down">
+          <span></span>
+        </div> -->
+      </section>
+
+      <section id="about" class="section">
+        <div class="container about-grid">
+          <div class="about-content reveal">
+            <p class="eyebrow">About NextGen Web</p>
+            <h2>Luxury digital experiences for ambitious brands.</h2>
+            <p>
+              NextGen Web is a full-service web development agency focused on premium strategy, elegant design, and measurable growth. We build websites that look exceptional and perform beautifully on every screen.
+            </p>
+            <div class="about-pillars">
+              <div>
+                <h3>Mission</h3>
+                <p>Deliver world-class websites that help brands stand out and grow.</p>
+              </div>
+              <div>
+                <h3>Vision</h3>
+                <p>Create digital experiences that feel effortless, premium and unforgettable.</p>
+              </div>
+              <div>
+                <h3>Our Experience</h3>
+                <p>Years of expertise across startups, agencies, schools, healthcare and luxury businesses.</p>
+              </div>
+            </div>
+            <div class="about-list">
+              <span>Why clients trust us</span>
+              <ul>
+                <li>Transparent communication</li>
+                <li>Fast turnaround</li>
+                <li>Clean, scalable code</li>
+                <li>Long-term support</li>
+              </ul>
+            </div>
+          </div>
+          <!-- <div class="about-visual reveal">
+            <img src="hero-illustration.svg" alt="Premium agency visuals" />
+          </div> -->
+        </div>
+      </section>
+
+      <section id="services" class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Services</p>
+            <h2>Every service designed to elevate your online presence.</h2>
+          </div>
+          <div class="services-grid">
+            <article class="glass-card reveal">
+              <div class="card-icon">💼</div>
+              <h3>Business Website</h3>
+              <p>Elevated digital storefronts for companies ready to impress and convert.</p>
+            </article>
+            <article class="glass-card reveal">
+              <div class="card-icon">🎨</div>
+              <h3>Portfolio Website</h3>
+              <p>Curated websites for creatives, consultants and personal brands.</p>
+            </article>
+            <article class="glass-card reveal">
+              <div class="card-icon">📈</div>
+              <h3>Landing Page</h3>
+              <p>High-impact pages designed to capture leads and drive action.</p>
+            </article>
+            <article class="glass-card reveal">
+              <div class="card-icon">🛍️</div>
+              <h3>E-commerce Website</h3>
+              <p>Modern shopping experiences with smooth checkout and premium presentation.</p>
+            </article>
+            <article class="glass-card reveal">
+              <div class="card-icon">🏫</div>
+              <h3>School Website</h3>
+              <p>Professional, accessible websites for schools and educational institutions.</p>
+            </article>
+            <article class="glass-card reveal">
+              <div class="card-icon">🏥</div>
+              <h3>Hospital Website</h3>
+              <p>Clean, trustworthy platforms for healthcare services and patient support.</p>
+            </article>
+            <article class="glass-card reveal">
+              <div class="card-icon">🍽️</div>
+              <h3>Restaurant Website</h3>
+              <p>Beautiful menus, reservations and delivery experiences built to delight.</p>
+            </article>
+            <article class="glass-card reveal">
+              <div class="card-icon">🏠</div>
+              <h3>Real Estate Website</h3>
+              <p>Luxury property experiences with strong calls to action and listings.</p>
+            </article>
+            <article class="glass-card reveal">
+              <div class="card-icon">🧩</div>
+              <h3>WordPress Website</h3>
+              <p>Custom WordPress builds with flexibility and ease of content management.</p>
+            </article>
+            <article class="glass-card reveal">
+              <div class="card-icon">⚙️</div>
+              <h3>Custom Web Application</h3>
+              <p>Advanced web apps with polished interfaces and reliable performance.</p>
+            </article>
+            <article class="glass-card reveal">
+              <div class="card-icon">✨</div>
+              <h3>Website Redesign</h3>
+              <p>Refresh legacy websites into modern, conversion-ready platforms.</p>
+            </article>
+            <article class="glass-card reveal">
+              <div class="card-icon">🧰</div>
+              <h3>Website Maintenance</h3>
+              <p>Ongoing updates, monitoring and improvements for long-term success.</p>
+            </article>
+            <article class="glass-card reveal">
+              <div class="card-icon">🔍</div>
+              <h3>SEO Optimization</h3>
+              <p>Improve visibility, authority and traffic with technical and on-page SEO.</p>
+            </article>
+            <article class="glass-card reveal">
+              <div class="card-icon">⚡</div>
+              <h3>Speed Optimization</h3>
+              <p>Lightweight pages that load fast and feel instantly responsive.</p>
+            </article>
+            <article class="glass-card reveal">
+              <div class="card-icon">📱</div>
+              <h3>Responsive Design</h3>
+              <p>Pixel-perfect experiences across desktop, tablet and mobile devices.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section team-section" id="team">
+        <div class="team-background" aria-hidden="true">
+          <div class="team-glow-layer">
+            <div class="team-blob team-blob-one"></div>
+            <div class="team-blob team-blob-two"></div>
+            <div class="team-blob team-blob-three"></div>
+            <div class="team-particles">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+        </div>
+        <div class="container">
+          <div class="section-heading reveal team-intro">
+            <!-- <p class="eyebrow">Small Label</p> -->
+            <h3>MEET OUR TEAM</h3>
+            <h3>Meet the Team Behind Next Gen</h3>
+            <p class="team-subtitle">
+              Behind every successful digital project is a passionate team. We combine Web Development, Digital Marketing and Social Media expertise to help businesses build, grow and dominate online.
+            </p>
+          </div>
+
+          <div class="team-slider" aria-live="polite">
+            <div class="team-track">
+              <article class="team-card reveal team-card-left is-active">
+              <div class="team-visual">
+                <div class="team-ring"></div>
+                <img src="balendra-img4.png" width='220' height='220' viewBox='0 0 220 220'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%230ea5e9'/%3E%3Cstop offset='100%25' stop-color='%236366f1'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='220' height='220' rx='110' fill='url(%23g)'/%3E%3Ccircle cx='110' cy='88' r='44' fill='%23f8fbff' opacity='0.96'/%3E%3Cpath d='M54 191c10-34 38-54 56-54s46 20 56 54' fill='%23f8fbff' opacity='0.96'/%3E%3C/svg%3E" alt="Balendra Tripathi" />
+              </div>
+              <div class="team-body">
+                <div class="team-topline">
+                  <span class="team-badge">Founder</span>
+                  <span class="team-badge alt">Available for Projects</span>
+                </div>
+                <h3 class="team-name">Balendra Tripathi</h3>
+                <p class="team-role">Founder &amp; Full Stack Web Developer</p>
+                <p class="team-description">I build fast, modern and responsive websites that help businesses grow online. From UI design to deployment, I focus on creating digital experiences that convert visitors into customers.</p>
+                <div class="team-skills">
+                  <span>HTML</span>
+                  <span>CSS</span>
+                  <span>JavaScript</span>
+                  <span>React</span>
+                  <span>Node.js</span>
+                  <span>WordPress</span>
+                  <span>UI/UX</span>
+                  <span>Python</span>
+                  <span>MangoDb</span>
+                  <span>MySQL</span>
+                </div>
+                <div class="team-tags">
+                  <span>Ahmedabad</span>
+                </div>
+              </div>
+              <div class="team-social">              
+                 <a href="https://www.linkedin.com/in/balendra-tripathi-8410a8301/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6.94 8.5A1.56 1.56 0 1 0 6.94 5.38a1.56 1.56 0 0 0 0 3.12Z"></path><path d="M5.5 9.75h2.88V18H5.5z"></path><path d="M10.75 9.75h2.76v1.13h.04c.38-.73 1.32-1.49 2.72-1.49 2.91 0 3.45 1.92 3.45 4.41V18h-2.88v-7.38c0-1.76-.03-4.03-2.45-4.03-2.46 0-2.84 1.92-2.84 3.9V18H10.75z"></path></svg>
+                </a>           
+                 <a href="https://www.instagram.com/nextgen_.web?igsh=MWY3MmVxY3RtaWJkag==" target="_blank" rel="noreferrer" aria-label="Instagram">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><path d="M17.5 6.5h.01"></path></svg>
+                </a>
+                <a href="team.nextgenweb@gmail.com" aria-label="Email" target="_blank">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"></path><path d="m4 7 8 6 8-6"></path></svg>
+                </a>
+              </div>
+            </article>
+
+              <article class="team-card reveal team-card-center">
+              <div class="team-visual">
+                <div class="team-ring"></div>
+                <img src="sarthak-img.jpeg" width='220' height='220' viewBox='0 0 220 220'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%233b82f6'/%3E%3Cstop offset='100%25' stop-color='%230f766e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='220' height='220' rx='110' fill='url(%23g)'/%3E%3Ccircle cx='110' cy='88' r='44' fill='%23f8fbff' opacity='0.96'/%3E%3Cpath d='M54 191c10-34 38-54 56-54s46 20 56 54' fill='%23f8fbff' opacity='0.96'/%3E%3C/svg%3E" alt="Sarthak" />
+              </div>
+              <div class="team-body">
+                <div class="team-topline">
+                  <span class="team-badge">Marketing</span>
+                </div>
+                <h3 class="team-name">Sarthak Makwana</h3>
+                <p class="team-role">Marketing Manager</p>
+                <p class="team-description">Responsible for business strategy, customer communication, lead generation and helping clients achieve maximum online growth through result-driven marketing strategies.</p>
+                <div class="team-skills">
+                  <span>Brand Strategy</span>
+                  <span>Lead Generation</span>
+                  <span>Business Growth</span>
+                  <span>Client Communication</span>
+                  <span>Digital Marketing</span>
+                  <span>Sales</span>
+                </div>
+                <div class="team-tags">
+                  <span>Marketing Expert</span>
+                  <span>Business Strategy</span>
+                  <span>Growth Focused</span>
+                </div>
+              </div>
+              <div class="team-social">
+                <a href="https://www.instagram.com/nextgen_.web?igsh=MWY3MmVxY3RtaWJkag==" target="_blank" rel="noreferrer" aria-label="Instagram">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><path d="M17.5 6.5h.01"></path></svg>
+                </a>
+                <a href="mailto:team.nextgenweb@gmail.com" aria-label="Email">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"></path><path d="m4 7 8 6 8-6"></path></svg>
+                </a>
+              </div>
+            </article>
+
+              <article class="team-card reveal team-card-right">
+              <div class="team-visual">
+                <div class="team-ring"></div>
+                <img src="badal-img.jpeg" width='320' height='320' viewBox='0 0 220 220'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%238b5cf6'/%3E%3Cstop offset='100%25' stop-color='%231d4ed8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='220' height='220' rx='110' fill='url(%23g)'/%3E%3Ccircle cx='110' cy='88' r='44' fill='%23f8fbff' opacity='0.96'/%3E%3Cpath d='M54 191c10-34 38-54 56-54s46 20 56 54' fill='%23f8fbff' opacity='0.96'/%3E%3C/svg%3E" alt="Badal" />
+              </div>
+              <div class="team-body">
+                <div class="team-topline">
+                  <span class="team-badge">Creative</span>
+                </div>
+                <h3 class="team-name">Badal Kushwaha</h3>
+                <p class="team-role">Social Media Manager</p>
+                <p class="team-description">Creates engaging content, manages social media presence and helps brands build a strong online identity across multiple digital platforms.</p>
+                <div class="team-skills">
+                  <span>Instagram Marketing</span>
+                  <span>Facebook</span>
+                  <span>Reels</span>
+                  <span>Content Planning</span>
+                  <span>Branding</span>
+                  <span>Community Growth</span>
+                </div>
+                <div class="team-tags">
+                  <span>Content Creator</span>
+                  <span>Social Expert</span>
+                  <span>Creative Mind</span>
+                </div>
+              </div>
+              <div class="team-social">
+                <a href="https://www.instagram.com/nextgen_.web?igsh=MWY3MmVxY3RtaWJkag==" target="_blank" rel="noreferrer" aria-label="Instagram">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><path d="M17.5 6.5h.01"></path></svg>
+                </a>
+                <a href="mailto:team.nextgenweb@gmail.com" aria-label="Email">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"></path><path d="m4 7 8 6 8-6"></path></svg>
+                </a>
+              </div>
+            </article>
+            </div>
+            <div class="team-dots" aria-label="Team member navigation">
+              <button class="team-dot" data-team-index="0" aria-label="Show Balendra Tripathi"></button>
+              <button class="team-dot" data-team-index="1" aria-label="Show Sarthak"></button>
+              <button class="team-dot" data-team-index="2" aria-label="Show Badal"></button>
+            </div>
+          </div>
+
+          <div class="team-statement reveal">
+            <p>Together we combine Web Development, Digital Marketing and Social Media expertise to help businesses build a complete online presence.</p>
+            <p class="team-quote">We're not just freelancers. We're a dedicated digital team focused on building <span>Brands</span> that stand out through <span>Web Development</span>, <span>Digital Marketing</span> and <span>Social Media</span>.</p>
+          </div>
+
+          <div class="team-cta reveal">
+            <a class="btn" href="#contact">Let's Build Something Amazing</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Why Choose Us</p>
+            <h2>Premium support, polished craft and measurable results.</h2>
+          </div>
+          <div class="feature-grid">
+            <article class="feature-card reveal">
+              <h3>Fast Delivery</h3>
+              <p>Launch quickly without compromising on quality or detail.</p>
+            </article>
+            <article class="feature-card reveal">
+              <h3>Modern UI Design</h3>
+              <p>Interfaces crafted to feel refined, current and conversion-ready.</p>
+            </article>
+            <article class="feature-card reveal">
+              <h3>SEO Friendly</h3>
+              <p>Structure and content built to grow organic visibility.</p>
+            </article>
+            <article class="feature-card reveal">
+              <h3>Responsive Design</h3>
+              <p>Seamless experiences from mobile to large desktop screens.</p>
+            </article>
+            <article class="feature-card reveal">
+              <h3>Affordable Pricing</h3>
+              <p>Flexible packages suited to early-stage and established brands.</p>
+            </article>
+            <article class="feature-card reveal">
+              <h3>Clean Code</h3>
+              <p>Structured, maintainable code that scales as your business grows.</p>
+            </article>
+            <article class="feature-card reveal">
+              <h3>Secure Website</h3>
+              <p>Protection and reliability built into every project from the start.</p>
+            </article>
+            <article class="feature-card reveal">
+              <h3>Lifetime Support</h3>
+              <p>We stay available for updates, changes and future growth.</p>
+            </article>
+            <article class="feature-card reveal">
+              <h3>Client Satisfaction</h3>
+              <p>Thoughtful collaboration and results that consistently exceed expectations.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="process" class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Work Process</p>
+            <h2>A refined process from strategy to launch.</h2>
+          </div>
+          <div class="timeline reveal">
+            <div class="timeline-step">
+              <span>01</span>
+              <h3>Discuss Project</h3>
+              <p>We align on goals, audience and growth opportunities.</p>
+            </div>
+            <div class="timeline-step">
+              <span>02</span>
+              <h3>Planning</h3>
+              <p>Wireframes, content structure and a roadmap for delivery.</p>
+            </div>
+            <div class="timeline-step">
+              <span>03</span>
+              <h3>UI Design</h3>
+              <p>Luxury visuals and a polished interface tailored to your brand.</p>
+            </div>
+            <div class="timeline-step">
+              <span>04</span>
+              <h3>Development</h3>
+              <p>Fast, responsive and scalable implementation with clean code.</p>
+            </div>
+            <div class="timeline-step">
+              <span>05</span>
+              <h3>Testing</h3>
+              <p>Cross-device validation, performance tuning and QA checks.</p>
+            </div>
+            <div class="timeline-step">
+              <span>06</span>
+              <h3>Launch</h3>
+              <p>Your new website goes live with confidence and monitoring.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Portfolio</p>
+            <h2>Selected projects that combine design and conversion.</h2>
+          </div>
+          <div class="portfolio-grid">
+            <article class="portfolio-card reveal">
+              <div class="portfolio-media">
+                <img src="Meheriya logo.png" alt="Modern business website placeholder" />
+              </div>
+              <div class="portfolio-body">
+                <h3>Mehariya Visuals</h3>
+                <p>Brand & Website</p>
+                <div class="portfolio-actions">
+                  <a href="https://balendra8769.github.io/Maheriya-Visuals/" target="_blank">View Project</a>
+                  <a href="https://balendra8769.github.io/Maheriya-Visuals/" target="_blank">Live Demo</a>
+                </div>
+              </div>
+            </article>
+            <article class="portfolio-card reveal">
+              <div class="portfolio-media">
+                <img src="sanvi care.png" alt="Luxury landing page placeholder" />
+              </div>
+              <div class="portfolio-body">
+                <h3>Sanvi</h3>
+                <p>Medical-Cilinic</p>
+                <div class="portfolio-actions">
+                  <a href="https://badalkushwaha10.github.io/saanvicare/" target="_blank">View Project</a>
+                  <a href="https://badalkushwaha10.github.io/saanvicare/" target="_blank">Live Demo</a>
+                </div>
+              </div>
+            </article>
+            <article class="portfolio-card reveal">
+              <div class="portfolio-media">
+                <img src="eyan logo.png" alt="Premium e-commerce experience placeholder" />
+              </div>
+              <div class="portfolio-body">
+                <h3>Eyan Consultancy</h3>
+                <p>Consultancy</p>
+                <div class="portfolio-actions">
+                  <a href="https://eyan-consultancy.netlify.app/" target="_blank">View Project</a>
+                  <a href="https://eyan-consultancy.netlify.app/" target="_blank">Live Demo</a>
+                </div>
+              </div>
+            </article>
+            <article class="portfolio-card reveal">
+              <div class="portfolio-media">
+                <img src="resto-img.png" alt="Upcoming project placeholder" />
+              </div>
+              <div class="portfolio-body">
+                <h3>Saanvi Restaurant</h3>
+                <p>Restaurant & Cafe</p>
+                <div class="portfolio-actions">
+                  <a href="https://badalkushwaha10.github.io/SAANVI-RESTAURANT/" target="_blank">View Project</a>
+                  <a href="https://badalkushwaha10.github.io/SAANVI-RESTAURANT/" target="_blank">Live Demo</a>
+                </div>
+              </div>
+            </article>
+            <!-- <article class="portfolio-card reveal">
+              <div class="portfolio-media">
+                <img src="gt agency.png" alt="Luxury landing page placeholder" />
+              </div>
+              <div class="portfolio-body">
+                <h3>Globe Trek</h3>
+                <p>Travel Agency</p>
+                <div class="portfolio-actions">
+                  <a href="https://balendra8769.github.io/GlobeTrek/" target="_blank">View Project</a>
+                  <a href="https://balendra8769.github.io/GlobeTrek/" target="_blank">Live Demo</a>
+                </div>
+              </div>
+            </article> -->
+            <article class="portfolio-card reveal">
+              <div class="portfolio-media">
+                <img src="jay danidhar vala.png" alt="Luxury landing page placeholder" />
+              </div>
+              <div class="portfolio-body">
+                <h3>Jay Danidhar Vala</h3>
+                <p>Tours And Travels</p>
+                <div class="portfolio-actions">
+                  <a href="https://jay-danidhar-vala.netlify.app/" target="_blank">View Project</a>
+                  <a href="https://jay-danidhar-vala.netlify.app/" target="_blank">Live Demo</a>
+                </div>
+              </div>
+            </article>  
+          </div>
+        </div>
+      </section>
+
+      <section id="tech" class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Tech Stack</p>
+            <h2>Modern tools powering premium digital experiences.</h2>
+          </div>
+          <div class="tech-grid">
+            <div class="tech-badge reveal">HTML</div>
+            <div class="tech-badge reveal">CSS</div>
+            <div class="tech-badge reveal">JavaScript</div>
+            <div class="tech-badge reveal">Bootstrap</div>
+            <div class="tech-badge reveal">Tailwind CSS</div>
+            <div class="tech-badge reveal">React</div>
+            <div class="tech-badge reveal">Next.js</div>
+            <div class="tech-badge reveal">Node.js</div>
+            <div class="tech-badge reveal">Express</div>
+            <div class="tech-badge reveal">PHP</div>
+            <div class="tech-badge reveal">MySQL</div>
+            <div class="tech-badge reveal">MongoDB</div>
+            <div class="tech-badge reveal">Firebase</div>
+            <div class="tech-badge reveal">WordPress</div>
+            <div class="tech-badge reveal">Git</div>
+            <div class="tech-badge reveal">GitHub</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section stats-section">
+        <div class="container stats-grid">
+          <div class="stat-card reveal">
+            <strong data-count="10" data-suffix="+">0</strong>
+            <span>Projects Completed</span>
+          </div>
+          <div class="stat-card reveal">
+            <strong data-count="8" data-suffix="+">0</strong>
+            <span>Happy Clients</span>
+          </div>
+          <div class="stat-card reveal">  
+            <strong data-count="95" data-suffix="%">0</strong>
+            <span>Client Satisfaction</span>
+          </div>
+          <div class="stat-card reveal">
+            <strong data-count="24" data-suffix="/7">0</strong>
+            <span>Support</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="reviews" class="section reviews-section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="eyebrow">Reviews</p>
+            <h2>What our Indian clients say.</h2>
+          </div>
+          <div class="testimonial-slider reveal">
+            <div class="testimonial-track">
+              <article class="testimonial-card active">
+                <p>“NextGen Web delivered a polished website that boosted our lead quality and trust instantly.”</p>
+                <div>
+                  <strong>Akshay Shah</strong>
+                  <span>Founder, Blue Kite Studio</span>
+                </div>
+              </article>
+              <article class="testimonial-card">
+                <p>“The launch was smooth and the new design helped us stand out in a crowded market.”</p>
+                <div>
+                  <strong>Priya Mehta</strong>
+                  <span>Marketing Head, Lotus Living</span>
+                </div>
+              </article>
+              <article class="testimonial-card">
+                <p>“Every detail felt premium, and the website performance improved faster than expected.”</p>
+                <div>
+                  <strong>Rohit Verma</strong>
+                  <span>CEO, Vistaar Solutions</span>
+                </div>
+              </article>
+            </div>
+            <div class="slider-dots" aria-label="Testimonial navigation">
+              <button class="dot active" aria-label="Show testimonial 1"></button>
+              <button class="dot" aria-label="Show testimonial 2"></button>
+              <button class="dot" aria-label="Show testimonial 3"></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section">
+        <div class="container faq-grid">
+          <div class="section-heading reveal">
+            <p class="eyebrow">FAQ</p>
+            <h2>Questions clients ask before they begin.</h2>
+          </div>
+          <div class="faq-list reveal">
+            <div class="faq-item active">
+              <button class="faq-question">How long does a project take?</button>
+              <div class="faq-answer">
+                <p>Most projects are delivered within 2 to 6 weeks depending on scope and complexity.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question">Do you build custom features?</button>
+              <div class="faq-answer">
+                <p>Yes. We build polished custom interfaces and advanced functionality for growing brands.</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question">Can you redesign an existing website?</button>
+              <div class="faq-answer">
+                <p>Absolutely. We can modernize an existing platform and improve performance significantly.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div class="container contact-grid">
+          <div class="contact-copy reveal">
+            <p class="eyebrow">Contact</p>
+            <h2>Let’s build something remarkable together.</h2>
+            <p>Tell us about your goals and we’ll shape a premium website experience around your brand.</p>
+            <div class="contact-details">
+              <p><strong>Email</strong><br /><a href="mailto:team.nextgenweb@gmail.com">team.nextgenweb@gmail.com</a></p>
+              <p><strong>Phone</strong><br /><a href="tel:+918511637072">+91 85116 37072</a><br /><a href="tel:+918726800357">+91 87268 00357</a></p>
+              <p><strong>Location</strong><br />Ahmedabad, India</p>
+            </div>
+          </div>
+
+          <form id="contact-form" class="contact-form reveal">
+            <div class="form-row">
+              <label>
+                Full Name
+                <input type="text" name="fullName" placeholder="Balendra Tripathi" />
+              </label>
+              <label>
+                Email
+                <input type="email" name="email" placeholder="you@example.com" />
+              </label>
+            </div>
+            <div class="form-row">
+              <label>
+                Phone
+                <input type="tel" name="phone" placeholder="+91 91234 56789" />
+              </label>
+              <label>
+                Company
+                <input type="text" name="company" placeholder="Your brand" />
+              </label>
+            </div>
+            <label>
+              Budget
+              <input type="text" name="budget" placeholder="Select a range" />
+            </label>
+            <label>
+              Project Details
+              <textarea name="message" rows="5" placeholder="Tell us about your vision, timeline and goals."></textarea>
+            </label>
+            <button class="btn" type="submit">Submit Inquiry</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="logo-placeholder footer-logo" href="#home">
+            <span class="logo-mark"><img src="logo.png" alt=""></span>
+            <span>NextGen Web</span>
+          </a>
+          <p>Premium websites that combine strategy, design and performance.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Social Media</h4>
+          <div class="social-links">
+            <a href="https://www.instagram.com/nextgen_.web?igsh=MWY3MmVxY3RtaWJkag==" target="_blank" aria-label="Instagram">Instagram</a>
+            <a href="#" aria-label="LinkedIn">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© <span id="year"></span> NextGen Web. All rights reserved.</p>
+      </div>
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" title="Go to top">
+        <span>↑</span>
+    </button>
+    </footer>
+  </body>
+</html>
